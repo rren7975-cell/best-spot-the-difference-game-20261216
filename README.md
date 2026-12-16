@@ -59,9 +59,9 @@ No build, no dependencies (Node 18+ for the server; the game itself is one
 self-contained HTML file that also works opened straight from disk):
 
 ```sh
-node main.ts          # then open http://localhost:8080
-# or: node serve.ts   # same server
+node serve.ts         # then open http://localhost:8080
 # or simply open game/index.html in a browser
+# (node main.ts is the make.fun entrypoint: it hands the game in and exits)
 ```
 
 Run the data-integrity tests (scene/difference invariants, single-file
